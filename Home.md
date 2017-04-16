@@ -1,3 +1,3 @@
 Welcome to the test wiki!
 
-Here's a link to page 2.
+Here's a link to [[page two|page two]].
